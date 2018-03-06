@@ -10,4 +10,6 @@ Welcome to the study-aw-spring-framework wiki!
         - copiar mysql-connector-java-5.1.45-bin.jar para [APACHE-TOMCAT]\lib
     - C3P0:JDBC DataSources/Resource Pools 0.9.5.2
         - copiar c3p0-0.9.5.2.jar e mchange-commons-java-0.2.11.jar de [C3P0]\lib para [APACHE-TOMCAT]\lib
+- MySql
+- Se o hotdeploy do IntelliJ não funcionar, instalar o myjrebel
 
