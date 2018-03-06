@@ -3,6 +3,7 @@ Welcome to the study-aw-spring-framework wiki!
 1. Ambiente
 
 - IntelliJ
+- java 1.8
 - Maven
 - Apache Tomcat
     - MySQL Connector/J 5.1.45 
