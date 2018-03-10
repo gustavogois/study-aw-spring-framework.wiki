@@ -13,4 +13,3 @@ Welcome to the study-aw-spring-framework wiki!
 - MySql
 - Se o hotdeploy do IntelliJ não funcionar, instalar o myjrebel
 -Thymeleaf
-
